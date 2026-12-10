@@ -4,8 +4,6 @@ Single-page web presentation for the COMP543 project **Marmont_Solution_v1.0.0**
 an encrypted Word-document message hidden inside an ordinary image, secured with
 Napoleon's 1809 cipher to General Marmont.
 
-**Live:** https://napoleon-comp543-bz36.zai-ai.site
-
 ## Contents
 
 | File | Purpose |
